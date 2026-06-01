@@ -1,0 +1,52 @@
+# ==========================================
+# Gradle & Build Artifacts
+# ==========================================
+.gradle/
+build/
+out/
+bin/
+
+# Ignore built jars (unless you explicitly want to track releases in git)
+*.jar
+!gradle-wrapper.jar
+
+# ==========================================
+# Minecraft / Forge Specific Generated Files
+# ==========================================
+# Run directories containing game logs, worlds, configs, and asset caches
+/run/
+/run_server/
+/run_client/
+/games/
+*.log
+*.lck
+
+# Forge Gradle specific caches
+.gradle-canvas/
+
+# ==========================================
+# IDE Metadata
+# ==========================================
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+# If you want to share run configurations, uncomment the next line:
+# !.idea/runConfigurations/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.factorypath
+
+# Visual Studio Code
+.vscode/
+
+# ==========================================
+# System / OS Files
+# ==========================================
+.DS_Store
+Thumbs.db
